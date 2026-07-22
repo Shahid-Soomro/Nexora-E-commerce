@@ -1,0 +1,2774 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- ========================================
+         BASIC META TAGS
+    ========================================= -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="NEXORA is a next-generation immersive e-commerce experience built with HTML5, Bootstrap 5 and Vanilla JavaScript.">
+
+    <meta name="keywords"
+          content="NEXORA, E-Commerce, Bootstrap 5, Vanilla JavaScript, 3D Product Viewer">
+
+    <meta name="author"
+          content="Shahid Ali">
+
+    <meta name="theme-color" content="#FFF7F2">
+
+    <title>
+        NEXORA | Next-Gen Immersive Store
+    </title>
+
+
+    <!-- ========================================
+         BOOTSTRAP 5 CSS
+    ========================================= -->
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+
+    <!-- ========================================
+         BOOTSTRAP ICONS
+    ========================================= -->
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+        rel="stylesheet">
+
+
+    <!-- ========================================
+         MAIN CSS
+    ========================================= -->
+
+    <link
+        rel="stylesheet"
+        href="css/style.css">
+
+</head>
+
+
+<body>
+
+    <!-- ========================================
+         ACCESSIBILITY SKIP LINK
+    ========================================= -->
+
+    <a
+        class="skip-link"
+        href="#mainContent">
+
+        Skip to main content
+
+    </a>
+
+
+    <!-- ========================================
+         PAGE LOADER
+    ========================================= -->
+
+    <div
+        class="page-loader"
+        id="pageLoader"
+        aria-hidden="true">
+
+        <div class="loader-content">
+
+            <div class="loader-logo">
+                N
+            </div>
+
+            <p>
+                Loading NEXORA
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- ========================================
+         ANNOUNCEMENT BAR
+    ========================================= -->
+
+    <div class="announcement-bar">
+
+        <div class="container">
+
+            <div class="announcement-content">
+
+                <p>
+
+                    <i class="bi bi-stars"></i>
+
+                    Free express delivery on orders above $150
+
+                </p>
+
+                <button
+                    class="announcement-close"
+                    id="announcementClose"
+                    type="button"
+                    aria-label="Close announcement">
+
+                    <i class="bi bi-x-lg"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ========================================
+         HEADER
+    ========================================= -->
+
+    <header
+        class="main-header"
+        id="mainHeader">
+
+        <nav
+            class="navbar navbar-expand-lg"
+            aria-label="Main navigation">
+
+            <div class="container">
+
+                <!-- Logo -->
+
+                <a
+                    class="navbar-brand nexora-logo"
+                    href="#home"
+                    aria-label="NEXORA home">
+
+                    <span class="logo-mark">
+                        N
+                    </span>
+
+                    <span class="logo-text">
+                        NEXORA
+                    </span>
+
+                </a>
+
+
+                <!-- Mobile Buttons -->
+
+                <div class="mobile-header-actions">
+
+                    <button
+                        class="header-icon-btn cart-trigger"
+                        type="button"
+                        data-bs-toggle="offcanvas"
+                        data-bs-target="#cartOffcanvas"
+                        aria-controls="cartOffcanvas"
+                        aria-label="Open shopping cart">
+
+                        <i class="bi bi-bag"></i>
+
+                        <span
+                            class="cart-count"
+                            id="mobileCartCount">
+
+                            0
+
+                        </span>
+
+                    </button>
+
+
+                    <button
+                        class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#mainNavbar"
+                        aria-controls="mainNavbar"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation">
+
+                        <span class="navbar-toggler-icon"></span>
+
+                    </button>
+
+                </div>
+
+
+                <!-- Navigation -->
+
+                <div
+                    class="collapse navbar-collapse"
+                    id="mainNavbar">
+
+                    <ul class="navbar-nav mx-auto">
+
+                        <li class="nav-item">
+
+                            <a
+                                class="nav-link active"
+                                href="#home">
+
+                                Home
+
+                            </a>
+
+                        </li>
+
+
+                        <li class="nav-item">
+
+                            <a
+                                class="nav-link"
+                                href="#products">
+
+                                Products
+
+                            </a>
+
+                        </li>
+
+
+                        <li class="nav-item">
+
+                            <a
+                                class="nav-link"
+                                href="#experience">
+
+                                3D Experience
+
+                            </a>
+
+                        </li>
+
+
+                        <li class="nav-item">
+
+                            <a
+                                class="nav-link"
+                                href="#benefits">
+
+                                Benefits
+
+                            </a>
+
+                        </li>
+
+
+                        <li class="nav-item">
+
+                            <a
+                                class="nav-link"
+                                href="#newsletter">
+
+                                Contact
+
+                            </a>
+
+                        </li>
+
+                    </ul>
+
+
+                    <!-- Desktop Header Actions -->
+
+                    <div class="desktop-header-actions">
+
+                        <button
+                            class="header-icon-btn"
+                            id="themeToggle"
+                            type="button"
+                            aria-label="Toggle color theme">
+
+                            <i
+                                class="bi bi-moon-stars"
+                                id="themeIcon">
+                            </i>
+
+                        </button>
+
+
+                        <button
+                            class="header-icon-btn"
+                            id="wishlistButton"
+                            type="button"
+                            aria-label="Open wishlist">
+
+                            <i class="bi bi-heart"></i>
+
+                            <span
+                                class="wishlist-count"
+                                id="wishlistCount">
+
+                                0
+
+                            </span>
+
+                        </button>
+
+
+                        <button
+                            class="header-icon-btn cart-trigger"
+                            type="button"
+                            data-bs-toggle="offcanvas"
+                            data-bs-target="#cartOffcanvas"
+                            aria-controls="cartOffcanvas"
+                            aria-label="Open shopping cart">
+
+                            <i class="bi bi-bag"></i>
+
+                            <span
+                                class="cart-count"
+                                id="cartCount">
+
+                                0
+
+                            </span>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ========================================
+         MAIN CONTENT
+    ========================================= -->
+
+    <main
+        id="mainContent">
+
+
+        <!-- ====================================
+             HERO SECTION
+        ===================================== -->
+
+        <section
+            class="hero-section"
+            id="home">
+
+            <div class="hero-background">
+
+                <div class="hero-orb hero-orb-one"></div>
+
+                <div class="hero-orb hero-orb-two"></div>
+
+                <div class="hero-grid"></div>
+
+            </div>
+
+
+            <div class="container">
+
+                <div class="row align-items-center min-vh-100">
+
+                    <!-- Hero Content -->
+
+                    <div class="col-lg-6">
+
+                        <div
+                            class="hero-content reveal-element">
+
+                            <div class="hero-label">
+
+                                <span class="label-dot"></span>
+
+                                Future of premium shopping
+
+                            </div>
+
+
+                            <h1 class="hero-title">
+
+                                Discover products beyond
+
+                                <span>
+                                    imagination.
+                                </span>
+
+                            </h1>
+
+
+                            <p class="hero-description">
+
+                                Explore a highly immersive shopping experience
+                                powered by interactive products, instant search,
+                                intelligent cart management and seamless checkout.
+
+                            </p>
+
+
+                            <div class="hero-actions">
+
+                                <a
+                                    class="btn nexora-btn-primary"
+                                    href="#products">
+
+                                    Explore products
+
+                                    <i class="bi bi-arrow-right"></i>
+
+                                </a>
+
+
+                                <a
+                                    class="btn nexora-btn-secondary"
+                                    href="#experience">
+
+                                    <i class="bi bi-box"></i>
+
+                                    View in 3D
+
+                                </a>
+
+                            </div>
+
+
+                            <!-- Hero Stats -->
+
+                            <div class="hero-stats">
+
+                                <div class="hero-stat">
+
+                                    <strong>
+                                        30+
+                                    </strong>
+
+                                    <span>
+                                        Premium products
+                                    </span>
+
+                                </div>
+
+
+                                <div class="hero-stat">
+
+                                    <strong>
+                                        4.9
+                                    </strong>
+
+                                    <span>
+                                        Customer rating
+                                    </span>
+
+                                </div>
+
+
+                                <div class="hero-stat">
+
+                                    <strong>
+                                        24/7
+                                    </strong>
+
+                                    <span>
+                                        Customer support
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Hero Visual -->
+
+                    <div class="col-lg-6">
+
+                        <div
+                            class="hero-visual reveal-element">
+
+                            <div class="hero-product-card">
+
+                                <div class="hero-product-top">
+
+                                    <span class="product-status">
+
+                                        <i class="bi bi-lightning-charge-fill"></i>
+
+                                        Trending
+
+                                    </span>
+
+
+                                    <button
+                                        class="hero-heart-btn"
+                                        type="button"
+                                        aria-label="Add featured product to wishlist">
+
+                                        <i class="bi bi-heart"></i>
+
+                                    </button>
+
+                                </div>
+
+
+                                <div class="hero-image-wrapper">
+
+                                    <img
+                                        src="assets/images/hero/hero-product.webp"
+                                        alt="Premium NEXORA wireless headphones"
+                                        width="650"
+                                        height="650"
+                                        fetchpriority="high">
+
+                                    <div class="floating-feature feature-one">
+
+                                        <i class="bi bi-soundwave"></i>
+
+                                        <span>
+                                            Spatial audio
+                                        </span>
+
+                                    </div>
+
+
+                                    <div class="floating-feature feature-two">
+
+                                        <i class="bi bi-battery-charging"></i>
+
+                                        <span>
+                                            40h battery
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="hero-product-info">
+
+                                    <div>
+
+                                        <span class="product-category">
+                                            Audio
+                                        </span>
+
+                                        <h2>
+                                            Nova X1 Headphones
+                                        </h2>
+
+                                    </div>
+
+
+                                    <div class="hero-product-price">
+
+                                        <span>
+                                            $299
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <a
+                class="scroll-indicator"
+                href="#products"
+                aria-label="Scroll to products">
+
+                <span>
+                    Scroll
+                </span>
+
+                <i class="bi bi-arrow-down"></i>
+
+            </a>
+
+        </section>
+
+
+        <!-- ====================================
+             BRAND STRIP
+        ===================================== -->
+
+        <section
+            class="brand-strip"
+            aria-label="Trusted technology features">
+
+            <div class="container">
+
+                <div class="brand-strip-grid">
+
+                    <div class="brand-item">
+
+                        <i class="bi bi-shield-check"></i>
+
+                        Secure checkout
+
+                    </div>
+
+
+                    <div class="brand-item">
+
+                        <i class="bi bi-truck"></i>
+
+                        Express delivery
+
+                    </div>
+
+
+                    <div class="brand-item">
+
+                        <i class="bi bi-arrow-repeat"></i>
+
+                        Easy returns
+
+                    </div>
+
+
+                    <div class="brand-item">
+
+                        <i class="bi bi-patch-check"></i>
+
+                        Genuine products
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ====================================
+             PRODUCTS SECTION
+        ===================================== -->
+
+        <section
+            class="products-section section-spacing"
+            id="products">
+
+            <div class="container">
+
+                <!-- Section Heading -->
+
+                <div class="section-heading reveal-element">
+
+                    <div>
+
+                        <span class="section-label">
+                            Curated collection
+                        </span>
+
+                        <h2>
+                            Explore premium products
+                        </h2>
+
+                    </div>
+
+
+                    <p>
+
+                        Discover hand-picked technology, lifestyle and
+                        creative products designed for modern living.
+
+                    </p>
+
+                </div>
+
+
+                <!-- Search and Filters -->
+
+                <div class="product-toolbar reveal-element">
+
+                    <div class="product-search-wrapper">
+
+                        <i class="bi bi-search"></i>
+
+                        <label
+                            class="visually-hidden"
+                            for="productSearch">
+
+                            Search products
+
+                        </label>
+
+                        <input
+                            class="form-control product-search"
+                            id="productSearch"
+                            type="search"
+                            placeholder="Search products instantly..."
+                            autocomplete="off">
+
+                        <button
+                            class="search-clear-btn"
+                            id="clearSearch"
+                            type="button"
+                            aria-label="Clear product search"
+                            hidden>
+
+                            <i class="bi bi-x-lg"></i>
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="toolbar-filters">
+
+                        <label
+                            class="visually-hidden"
+                            for="categoryFilter">
+
+                            Filter by category
+
+                        </label>
+
+                        <select
+                            class="form-select nexora-select"
+                            id="categoryFilter">
+
+                            <option value="all">
+                                All categories
+                            </option>
+
+                            <option value="audio">
+                                Audio
+                            </option>
+
+                            <option value="wearables">
+                                Wearables
+                            </option>
+
+                            <option value="gaming">
+                                Gaming
+                            </option>
+
+                            <option value="workspace">
+                                Workspace
+                            </option>
+
+                            <option value="mobile">
+                                Mobile
+                            </option>
+
+                            <option value="lifestyle">
+                                Lifestyle
+                            </option>
+
+                        </select>
+
+
+                        <label
+                            class="visually-hidden"
+                            for="sortFilter">
+
+                            Sort products
+
+                        </label>
+
+                        <select
+                            class="form-select nexora-select"
+                            id="sortFilter">
+
+                            <option value="featured">
+                                Featured
+                            </option>
+
+                            <option value="price-low">
+                                Price: low to high
+                            </option>
+
+                            <option value="price-high">
+                                Price: high to low
+                            </option>
+
+                            <option value="rating">
+                                Highest rated
+                            </option>
+
+                            <option value="newest">
+                                Newest arrivals
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Product Results Information -->
+
+                <div class="product-results-info">
+
+                    <p
+                        id="productResultText"
+                        aria-live="polite">
+
+                        Showing all products
+
+                    </p>
+
+
+                    <button
+                        class="filter-reset-btn"
+                        id="resetFilters"
+                        type="button">
+
+                        Reset filters
+
+                    </button>
+
+                </div>
+
+
+                <!-- Dynamic Product Grid -->
+
+                <div
+                    class="row g-4 product-grid"
+                    id="productsGrid"
+                    aria-live="polite">
+
+                    <!-- Products will be rendered by products.js -->
+
+                </div>
+
+
+                <!-- Empty Search State -->
+
+                <div
+                    class="empty-products-state"
+                    id="emptyProductsState"
+                    hidden>
+
+                    <div class="empty-state-icon">
+
+                        <i class="bi bi-search"></i>
+
+                    </div>
+
+                    <h3>
+                        No products found
+                    </h3>
+
+                    <p>
+
+                        Try another search term or reset the selected filters.
+
+                    </p>
+
+                    <button
+                        class="btn nexora-btn-primary"
+                        id="emptyResetButton"
+                        type="button">
+
+                        Reset search
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ====================================
+             3D PRODUCT EXPERIENCE
+        ===================================== -->
+
+        <section
+            class="experience-section section-spacing"
+            id="experience">
+
+            <div class="container">
+
+                <div class="row align-items-center g-5">
+
+                    <!-- 3D Viewer -->
+
+                    <div class="col-lg-7">
+
+                        <div
+                            class="model-viewer-card reveal-element"
+                            id="modelViewerSection">
+
+                            <div class="viewer-header">
+
+                                <div>
+
+                                    <span class="viewer-live-dot"></span>
+
+                                    Interactive product viewer
+
+                                </div>
+
+
+                                <span class="viewer-badge">
+
+                                    <i class="bi bi-box"></i>
+
+                                    3D
+
+                                </span>
+
+                            </div>
+
+
+                            <div
+                                class="model-viewer-mount"
+                                id="modelViewerMount"
+                                aria-label="Interactive 3D product viewer">
+
+                                <div
+                                    class="model-loading-placeholder"
+                                    id="modelLoadingPlaceholder">
+
+                                    <div class="model-placeholder-icon">
+
+                                        <i class="bi bi-box"></i>
+
+                                    </div>
+
+                                    <h3>
+                                        3D experience ready
+                                    </h3>
+
+                                    <p>
+
+                                        The interactive model will load when
+                                        this section enters your screen.
+
+                                    </p>
+
+                                    <div class="model-loader-line"></div>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="viewer-controls-info">
+
+                                <span>
+
+                                    <i class="bi bi-mouse"></i>
+
+                                    Drag to rotate
+
+                                </span>
+
+                                <span>
+
+                                    <i class="bi bi-zoom-in"></i>
+
+                                    Scroll to zoom
+
+                                </span>
+
+                                <span>
+
+                                    <i class="bi bi-hand-index-thumb"></i>
+
+                                    Touch enabled
+
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- 3D Section Content -->
+
+                    <div class="col-lg-5">
+
+                        <div class="experience-content reveal-element">
+
+                            <span class="section-label">
+                                Immersive technology
+                            </span>
+
+                            <h2>
+
+                                Experience every detail before you buy.
+
+                            </h2>
+
+                            <p>
+
+                                Rotate, zoom and inspect the featured product
+                                from every angle through our interactive,
+                                touch-friendly 3D product experience.
+
+                            </p>
+
+
+                            <ul class="experience-feature-list">
+
+                                <li>
+
+                                    <span>
+                                        <i class="bi bi-check2"></i>
+                                    </span>
+
+                                    Smooth drag-to-rotate controls
+
+                                </li>
+
+
+                                <li>
+
+                                    <span>
+                                        <i class="bi bi-check2"></i>
+                                    </span>
+
+                                    Mobile touch gesture support
+
+                                </li>
+
+
+                                <li>
+
+                                    <span>
+                                        <i class="bi bi-check2"></i>
+                                    </span>
+
+                                    Performance-focused lazy loading
+
+                                </li>
+
+
+                                <li>
+
+                                    <span>
+                                        <i class="bi bi-check2"></i>
+                                    </span>
+
+                                    Zero layout shift placeholder
+
+                                </li>
+
+                            </ul>
+
+
+                            <button
+                                class="btn nexora-btn-primary"
+                                id="addFeaturedToCart"
+                                type="button">
+
+                                <i class="bi bi-bag-plus"></i>
+
+                                Add featured product
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ====================================
+             BENEFITS SECTION
+        ===================================== -->
+
+        <section
+            class="benefits-section section-spacing"
+            id="benefits">
+
+            <div class="container">
+
+                <div class="section-heading centered reveal-element">
+
+                    <div>
+
+                        <span class="section-label">
+                            The NEXORA advantage
+                        </span>
+
+                        <h2>
+                            Shopping designed around you
+                        </h2>
+
+                    </div>
+
+
+                    <p>
+
+                        Every interaction has been carefully designed to
+                        make your shopping journey fast, secure and effortless.
+
+                    </p>
+
+                </div>
+
+
+                <div class="row g-4">
+
+                    <div class="col-md-6 col-lg-3">
+
+                        <article class="benefit-card reveal-element">
+
+                            <div class="benefit-icon">
+
+                                <i class="bi bi-lightning-charge"></i>
+
+                            </div>
+
+                            <h3>
+                                Instant discovery
+                            </h3>
+
+                            <p>
+
+                                Find products immediately with real-time
+                                client-side search and filters.
+
+                            </p>
+
+                        </article>
+
+                    </div>
+
+
+                    <div class="col-md-6 col-lg-3">
+
+                        <article class="benefit-card reveal-element">
+
+                            <div class="benefit-icon">
+
+                                <i class="bi bi-box"></i>
+
+                            </div>
+
+                            <h3>
+                                Immersive viewing
+                            </h3>
+
+                            <p>
+
+                                Inspect premium products through an
+                                interactive touch-enabled 3D viewer.
+
+                            </p>
+
+                        </article>
+
+                    </div>
+
+
+                    <div class="col-md-6 col-lg-3">
+
+                        <article class="benefit-card reveal-element">
+
+                            <div class="benefit-icon">
+
+                                <i class="bi bi-shield-lock"></i>
+
+                            </div>
+
+                            <h3>
+                                Secure checkout
+                            </h3>
+
+                            <p>
+
+                                Complete your purchase through a validated,
+                                multi-step checkout process.
+
+                            </p>
+
+                        </article>
+
+                    </div>
+
+
+                    <div class="col-md-6 col-lg-3">
+
+                        <article class="benefit-card reveal-element">
+
+                            <div class="benefit-icon">
+
+                                <i class="bi bi-phone"></i>
+
+                            </div>
+
+                            <h3>
+                                Mobile first
+                            </h3>
+
+                            <p>
+
+                                Enjoy a seamless experience across phones,
+                                tablets and desktop screens.
+
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ====================================
+             NEWSLETTER SECTION
+        ===================================== -->
+
+        <section
+            class="newsletter-section"
+            id="newsletter">
+
+            <div class="container">
+
+                <div class="newsletter-card reveal-element">
+
+                    <div class="newsletter-content">
+
+                        <span class="section-label">
+                            NEXORA updates
+                        </span>
+
+                        <h2>
+                            Stay ahead of what is next.
+                        </h2>
+
+                        <p>
+
+                            Receive exclusive product drops, immersive
+                            experiences and member-only offers.
+
+                        </p>
+
+                    </div>
+
+
+                    <form
+                        class="newsletter-form"
+                        id="newsletterForm"
+                        novalidate>
+
+                        <div class="newsletter-input-wrapper">
+
+                            <i class="bi bi-envelope"></i>
+
+                            <label
+                                class="visually-hidden"
+                                for="newsletterEmail">
+
+                                Email address
+
+                            </label>
+
+                            <input
+                                class="form-control"
+                                id="newsletterEmail"
+                                name="newsletterEmail"
+                                type="email"
+                                placeholder="Enter your email address"
+                                required>
+
+                            <button
+                                class="btn nexora-btn-primary"
+                                type="submit">
+
+                                Subscribe
+
+                                <i class="bi bi-arrow-right"></i>
+
+                            </button>
+
+                        </div>
+
+
+                        <div
+                            class="newsletter-message"
+                            id="newsletterMessage"
+                            aria-live="polite">
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ========================================
+         FOOTER
+    ========================================= -->
+
+    <footer class="main-footer">
+
+        <div class="container">
+
+            <div class="row g-5">
+
+                <div class="col-lg-5">
+
+                    <a
+                        class="footer-logo"
+                        href="#home">
+
+                        <span class="logo-mark">
+                            N
+                        </span>
+
+                        <span>
+                            NEXORA
+                        </span>
+
+                    </a>
+
+                    <p class="footer-description">
+
+                        A next-generation immersive e-commerce experience
+                        built with HTML5, Bootstrap 5 and Vanilla JavaScript.
+
+                    </p>
+
+
+                    <div class="footer-socials">
+
+                        <a
+                            href="#"
+                            aria-label="NEXORA Instagram">
+
+                            <i class="bi bi-instagram"></i>
+
+                        </a>
+
+
+                        <a
+                            href="#"
+                            aria-label="NEXORA Twitter">
+
+                            <i class="bi bi-twitter-x"></i>
+
+                        </a>
+
+
+                        <a
+                            href="#"
+                            aria-label="NEXORA LinkedIn">
+
+                            <i class="bi bi-linkedin"></i>
+
+                        </a>
+
+
+                        <a
+                            href="#"
+                            aria-label="NEXORA GitHub">
+
+                            <i class="bi bi-github"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-6 col-lg-2">
+
+                    <h3 class="footer-heading">
+                        Explore
+                    </h3>
+
+                    <ul class="footer-links">
+
+                        <li>
+                            <a href="#home">Home</a>
+                        </li>
+
+                        <li>
+                            <a href="#products">Products</a>
+                        </li>
+
+                        <li>
+                            <a href="#experience">3D Experience</a>
+                        </li>
+
+                        <li>
+                            <a href="#benefits">Benefits</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="col-6 col-lg-2">
+
+                    <h3 class="footer-heading">
+                        Support
+                    </h3>
+
+                    <ul class="footer-links">
+
+                        <li>
+                            <a href="#">Help Center</a>
+                        </li>
+
+                        <li>
+                            <a href="#">Shipping</a>
+                        </li>
+
+                        <li>
+                            <a href="#">Returns</a>
+                        </li>
+
+                        <li>
+                            <a href="#">Privacy</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="col-lg-3">
+
+                    <h3 class="footer-heading">
+                        Contact
+                    </h3>
+
+                    <ul class="footer-contact">
+
+                        <li>
+
+                            <i class="bi bi-envelope"></i>
+
+                            support@nexora.store
+
+                        </li>
+
+                        <li>
+
+                            <i class="bi bi-telephone"></i>
+
+                            +92 300 0000000
+
+                        </li>
+
+                        <li>
+
+                            <i class="bi bi-clock"></i>
+
+                            Support available 24/7
+
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+
+                    © <span id="currentYear"></span>
+                    NEXORA. All rights reserved.
+
+                </p>
+
+                <p>
+
+                    Designed for the Frontend Sprint Challenge.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ========================================
+         BACK TO TOP BUTTON
+    ========================================= -->
+
+    <button
+        class="back-to-top"
+        id="backToTop"
+        type="button"
+        aria-label="Back to top">
+
+        <i class="bi bi-arrow-up"></i>
+
+    </button>
+
+
+    <!-- ========================================
+         BOOTSTRAP OFFCANVAS CART
+    ========================================= -->
+
+    <aside
+        class="offcanvas offcanvas-end cart-offcanvas"
+        tabindex="-1"
+        id="cartOffcanvas"
+        aria-labelledby="cartOffcanvasLabel">
+
+        <div class="offcanvas-header">
+
+            <div>
+
+                <span class="cart-small-label">
+                    Your selection
+                </span>
+
+                <h2
+                    class="offcanvas-title"
+                    id="cartOffcanvasLabel">
+
+                    Shopping cart
+
+                </h2>
+
+            </div>
+
+
+            <button
+                class="btn-close"
+                type="button"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close cart">
+            </button>
+
+        </div>
+
+
+        <div class="offcanvas-body">
+
+            <!-- Empty Cart -->
+
+            <div
+                class="empty-cart"
+                id="emptyCart">
+
+                <div class="empty-cart-icon">
+
+                    <i class="bi bi-bag"></i>
+
+                </div>
+
+                <h3>
+                    Your cart is empty
+                </h3>
+
+                <p>
+
+                    Add some premium products to begin your order.
+
+                </p>
+
+                <button
+                    class="btn nexora-btn-primary"
+                    type="button"
+                    data-bs-dismiss="offcanvas">
+
+                    Explore products
+
+                </button>
+
+            </div>
+
+
+            <!-- Dynamic Cart Items -->
+
+            <div
+                class="cart-items"
+                id="cartItems"
+                aria-live="polite">
+            </div>
+
+        </div>
+
+
+        <!-- Cart Summary -->
+
+        <div
+            class="cart-summary"
+            id="cartSummary">
+
+            <div class="cart-summary-row">
+
+                <span>
+                    Subtotal
+                </span>
+
+                <strong id="cartSubtotal">
+                    $0.00
+                </strong>
+
+            </div>
+
+
+            <div class="cart-summary-row">
+
+                <span>
+                    Tax (8%)
+                </span>
+
+                <strong id="cartTax">
+                    $0.00
+                </strong>
+
+            </div>
+
+
+            <div class="cart-summary-row total">
+
+                <span>
+                    Total
+                </span>
+
+                <strong id="cartTotal">
+                    $0.00
+                </strong>
+
+            </div>
+
+
+            <button
+                class="btn nexora-btn-primary checkout-trigger-btn"
+                id="openCheckoutButton"
+                type="button">
+
+                Proceed to checkout
+
+                <i class="bi bi-arrow-right"></i>
+
+            </button>
+
+
+            <button
+                class="clear-cart-btn"
+                id="clearCartButton"
+                type="button">
+
+                <i class="bi bi-trash3"></i>
+
+                Clear cart
+
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ========================================
+         QUICK VIEW MODAL
+    ========================================= -->
+
+    <div
+        class="modal fade"
+        id="quickViewModal"
+        tabindex="-1"
+        aria-labelledby="quickViewModalLabel"
+        aria-hidden="true">
+
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+
+            <div class="modal-content nexora-modal">
+
+                <div class="modal-header">
+
+                    <h2
+                        class="modal-title visually-hidden"
+                        id="quickViewModalLabel">
+
+                        Product quick view
+
+                    </h2>
+
+                    <button
+                        class="btn-close"
+                        type="button"
+                        data-bs-dismiss="modal"
+                        aria-label="Close quick view">
+                    </button>
+
+                </div>
+
+
+                <div
+                    class="modal-body"
+                    id="quickViewContent">
+
+                    <!-- Product details rendered by JavaScript -->
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ========================================
+         MULTI-STEP CHECKOUT MODAL
+    ========================================= -->
+
+    <div
+        class="modal fade"
+        id="checkoutModal"
+        tabindex="-1"
+        aria-labelledby="checkoutModalLabel"
+        aria-hidden="true"
+        data-bs-backdrop="static">
+
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+
+            <div class="modal-content checkout-modal-content">
+
+                <!-- Checkout Header -->
+
+                <div class="modal-header checkout-modal-header">
+
+                    <div>
+
+                        <span class="checkout-small-label">
+                            Secure checkout
+                        </span>
+
+                        <h2
+                            class="modal-title"
+                            id="checkoutModalLabel">
+
+                            Complete your order
+
+                        </h2>
+
+                    </div>
+
+
+                    <button
+                        class="btn-close"
+                        type="button"
+                        data-bs-dismiss="modal"
+                        aria-label="Close checkout">
+                    </button>
+
+                </div>
+
+
+                <div class="modal-body">
+
+                    <!-- Checkout Progress -->
+
+                    <div
+                        class="checkout-progress"
+                        id="checkoutProgress">
+
+                        <div
+                            class="checkout-progress-item active"
+                            data-progress-step="1">
+
+                            <span>
+                                1
+                            </span>
+
+                            <div>
+
+                                <strong>
+                                    Shipping
+                                </strong>
+
+                                <small>
+                                    Delivery details
+                                </small>
+
+                            </div>
+
+                        </div>
+
+
+                        <div
+                            class="checkout-progress-line">
+                        </div>
+
+
+                        <div
+                            class="checkout-progress-item"
+                            data-progress-step="2">
+
+                            <span>
+                                2
+                            </span>
+
+                            <div>
+
+                                <strong>
+                                    Billing
+                                </strong>
+
+                                <small>
+                                    Payment details
+                                </small>
+
+                            </div>
+
+                        </div>
+
+
+                        <div
+                            class="checkout-progress-line">
+                        </div>
+
+
+                        <div
+                            class="checkout-progress-item"
+                            data-progress-step="3">
+
+                            <span>
+                                3
+                            </span>
+
+                            <div>
+
+                                <strong>
+                                    Review
+                                </strong>
+
+                                <small>
+                                    Confirm order
+                                </small>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <form
+                        id="checkoutForm"
+                        novalidate>
+
+                        <!-- ==============================
+                             STEP 1: SHIPPING
+                        =============================== -->
+
+                        <section
+                            class="checkout-step active"
+                            data-checkout-step="1">
+
+                            <div class="checkout-section-heading">
+
+                                <h3>
+                                    Shipping information
+                                </h3>
+
+                                <p>
+
+                                    Enter the address where your order
+                                    should be delivered.
+
+                                </p>
+
+                            </div>
+
+
+                            <div class="row g-3">
+
+                                <div class="col-md-6">
+
+                                    <label
+                                        class="form-label"
+                                        for="firstName">
+
+                                        First name
+
+                                    </label>
+
+                                    <input
+                                        class="form-control nexora-input"
+                                        id="firstName"
+                                        name="firstName"
+                                        type="text"
+                                        autocomplete="given-name"
+                                        minlength="2"
+                                        required>
+
+                                    <div class="invalid-feedback">
+
+                                        Enter a valid first name.
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="col-md-6">
+
+                                    <label
+                                        class="form-label"
+                                        for="lastName">
+
+                                        Last name
+
+                                    </label>
+
+                                    <input
+                                        class="form-control nexora-input"
+                                        id="lastName"
+                                        name="lastName"
+                                        type="text"
+                                        autocomplete="family-name"
+                                        minlength="2"
+                                        required>
+
+                                    <div class="invalid-feedback">
+
+                                        Enter a valid last name.
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="col-md-6">
+
+                                    <label
+                                        class="form-label"
+                                        for="checkoutEmail">
+
+                                        Email address
+
+                                    </label>
+
+                                    <input
+                                        class="form-control nexora-input"
+                                        id="checkoutEmail"
+                                        name="checkoutEmail"
+                                        type="email"
+                                        autocomplete="email"
+                                        required>
+
+                                    <div class="invalid-feedback">
+
+                                        Enter a valid email address.
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="col-md-6">
+
+                                    <label
+                                        class="form-label"
+                                        for="phoneNumber">
+
+                                        Phone number
+
+                                    </label>
+
+                                    <input
+                                        class="form-control nexora-input"
+                                        id="phoneNumber"
+                                        name="phoneNumber"
+                                        type="tel"
+                                        autocomplete="tel"
+                                        placeholder="+92 300 0000000"
+                                        pattern="^\+?[0-9\s\-]{10,18}$"
+                                        required>
+
+                                    <div class="invalid-feedback">
+
+                                        Enter a valid phone number.
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="col-12">
+
+                                    <label
+                                        class="form-label"
+                                        for="streetAddress">
+
+                                        Street address
+
+                                    </label>
+
+                                    <input
+                                        class="form-control nexora-input"
+                                        id="streetAddress"
+                                        name="streetAddress"
+                                        type="text"
+                                        autocomplete="street-address"
+                                        minlength="5"
+                                        required>
+
+                                    <div class="invalid-feedback">
+
+                                        Enter your complete street address.
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="col-md-5">
+
+                                    <label
+                                        class="form-label"
+                                        for="city">
+
+                                        City
+
+                                    </label>
+
+                                    <input
+                                        class="form-control nexora-input"
+                                        id="city"
+                                        name="city"
+                                        type="text"
+                                        autocomplete="address-level2"
+                                        required>
+
+                                    <div class="invalid-feedback">
+
+                                        Enter your city.
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="col-md-4">
+
+                                    <label
+                                        class="form-label"
+                                        for="province">
+
+                                        Province
+
+                                    </label>
+
+                                    <select
+                                        class="form-select nexora-input"
+                                        id="province"
+                                        name="province"
+                                        autocomplete="address-level1"
+                                        required>
+
+                                        <option value="">
+                                            Select province
+                                        </option>
+
+                                        <option value="Sindh">
+                                            Sindh
+                                        </option>
+
+                                        <option value="Punjab">
+                                            Punjab
+                                        </option>
+
+                                        <option value="Khyber Pakhtunkhwa">
+                                            Khyber Pakhtunkhwa
+                                        </option>
+
+                                        <option value="Balochistan">
+                                            Balochistan
+                                        </option>
+
+                                        <option value="Islamabad">
+                                            Islamabad Capital Territory
+                                        </option>
+
+                                    </select>
+
+                                    <div class="invalid-feedback">
+
+                                        Select your province.
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="col-md-3">
+
+                                    <label
+                                        class="form-label"
+                                        for="postalCode">
+
+                                        Postal code
+
+                                    </label>
+
+                                    <input
+                                        class="form-control nexora-input"
+                                        id="postalCode"
+                                        name="postalCode"
+                                        type="text"
+                                        autocomplete="postal-code"
+                                        pattern="[0-9]{5}"
+                                        maxlength="5"
+                                        required>
+
+                                    <div class="invalid-feedback">
+
+                                        Enter a valid 5-digit postal code.
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </section>
+
+
+                        <!-- ==============================
+                             STEP 2: BILLING
+                        =============================== -->
+
+                        <section
+                            class="checkout-step"
+                            data-checkout-step="2"
+                            hidden>
+
+                            <div class="checkout-section-heading">
+
+                                <h3>
+                                    Billing information
+                                </h3>
+
+                                <p>
+
+                                    Enter your secure payment details.
+
+                                </p>
+
+                            </div>
+
+
+                            <div class="payment-methods">
+
+                                <label class="payment-method-card active">
+
+                                    <input
+                                        type="radio"
+                                        name="paymentMethod"
+                                        value="card"
+                                        checked>
+
+                                    <span class="payment-method-icon">
+
+                                        <i class="bi bi-credit-card"></i>
+
+                                    </span>
+
+                                    <span>
+
+                                        <strong>
+                                            Credit or debit card
+                                        </strong>
+
+                                        <small>
+                                            Visa, Mastercard and UnionPay
+                                        </small>
+
+                                    </span>
+
+                                </label>
+
+
+                                <label class="payment-method-card">
+
+                                    <input
+                                        type="radio"
+                                        name="paymentMethod"
+                                        value="cash">
+
+                                    <span class="payment-method-icon">
+
+                                        <i class="bi bi-cash-stack"></i>
+
+                                    </span>
+
+                                    <span>
+
+                                        <strong>
+                                            Cash on delivery
+                                        </strong>
+
+                                        <small>
+                                            Pay when your order arrives
+                                        </small>
+
+                                    </span>
+
+                                </label>
+
+                            </div>
+
+
+                            <div
+                                class="card-payment-fields"
+                                id="cardPaymentFields">
+
+                                <div class="row g-3">
+
+                                    <div class="col-12">
+
+                                        <label
+                                            class="form-label"
+                                            for="cardholderName">
+
+                                            Cardholder name
+
+                                        </label>
+
+                                        <input
+                                            class="form-control nexora-input"
+                                            id="cardholderName"
+                                            name="cardholderName"
+                                            type="text"
+                                            autocomplete="cc-name"
+                                            minlength="3"
+                                            required>
+
+                                        <div class="invalid-feedback">
+
+                                            Enter the cardholder name.
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <div class="col-12">
+
+                                        <label
+                                            class="form-label"
+                                            for="cardNumber">
+
+                                            Card number
+
+                                        </label>
+
+                                        <div class="card-input-wrapper">
+
+                                            <input
+                                                class="form-control nexora-input"
+                                                id="cardNumber"
+                                                name="cardNumber"
+                                                type="text"
+                                                inputmode="numeric"
+                                                autocomplete="cc-number"
+                                                placeholder="1234 5678 9012 3456"
+                                                maxlength="19"
+                                                required>
+
+                                            <i class="bi bi-credit-card-2-front"></i>
+
+                                        </div>
+
+                                        <div class="invalid-feedback">
+
+                                            Enter a valid 16-digit card number.
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <div class="col-md-6">
+
+                                        <label
+                                            class="form-label"
+                                            for="cardExpiry">
+
+                                            Expiry date
+
+                                        </label>
+
+                                        <input
+                                            class="form-control nexora-input"
+                                            id="cardExpiry"
+                                            name="cardExpiry"
+                                            type="text"
+                                            inputmode="numeric"
+                                            autocomplete="cc-exp"
+                                            placeholder="MM/YY"
+                                            maxlength="5"
+                                            required>
+
+                                        <div class="invalid-feedback">
+
+                                            Enter a valid future expiry date.
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <div class="col-md-6">
+
+                                        <label
+                                            class="form-label"
+                                            for="cardCvv">
+
+                                            Security code
+
+                                        </label>
+
+                                        <input
+                                            class="form-control nexora-input"
+                                            id="cardCvv"
+                                            name="cardCvv"
+                                            type="password"
+                                            inputmode="numeric"
+                                            autocomplete="cc-csc"
+                                            placeholder="CVV"
+                                            pattern="[0-9]{3,4}"
+                                            maxlength="4"
+                                            required>
+
+                                        <div class="invalid-feedback">
+
+                                            Enter a valid 3 or 4-digit CVV.
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="secure-payment-note">
+
+                                <i class="bi bi-shield-lock"></i>
+
+                                <span>
+
+                                    Your payment information is protected
+                                    with secure form validation.
+
+                                </span>
+
+                            </div>
+
+                        </section>
+
+
+                        <!-- ==============================
+                             STEP 3: REVIEW
+                        =============================== -->
+
+                        <section
+                            class="checkout-step"
+                            data-checkout-step="3"
+                            hidden>
+
+                            <div class="checkout-section-heading">
+
+                                <h3>
+                                    Review your order
+                                </h3>
+
+                                <p>
+
+                                    Confirm your information before
+                                    placing the order.
+
+                                </p>
+
+                            </div>
+
+
+                            <div class="row g-4">
+
+                                <div class="col-lg-7">
+
+                                    <div class="review-block">
+
+                                        <div class="review-block-header">
+
+                                            <h4>
+                                                Delivery details
+                                            </h4>
+
+                                            <button
+                                                class="review-edit-btn"
+                                                type="button"
+                                                data-edit-step="1">
+
+                                                Edit
+
+                                            </button>
+
+                                        </div>
+
+                                        <div
+                                            class="review-address"
+                                            id="reviewShippingDetails">
+                                        </div>
+
+                                    </div>
+
+
+                                    <div class="review-block">
+
+                                        <div class="review-block-header">
+
+                                            <h4>
+                                                Payment method
+                                            </h4>
+
+                                            <button
+                                                class="review-edit-btn"
+                                                type="button"
+                                                data-edit-step="2">
+
+                                                Edit
+
+                                            </button>
+
+                                        </div>
+
+                                        <div
+                                            class="review-payment"
+                                            id="reviewPaymentDetails">
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="col-lg-5">
+
+                                    <div class="review-order-card">
+
+                                        <h4>
+                                            Order summary
+                                        </h4>
+
+                                        <div
+                                            class="review-order-items"
+                                            id="reviewOrderItems">
+                                        </div>
+
+
+                                        <div class="review-total-row">
+
+                                            <span>
+                                                Subtotal
+                                            </span>
+
+                                            <strong id="reviewSubtotal">
+                                                $0.00
+                                            </strong>
+
+                                        </div>
+
+
+                                        <div class="review-total-row">
+
+                                            <span>
+                                                Tax
+                                            </span>
+
+                                            <strong id="reviewTax">
+                                                $0.00
+                                            </strong>
+
+                                        </div>
+
+
+                                        <div class="review-total-row final">
+
+                                            <span>
+                                                Total
+                                            </span>
+
+                                            <strong id="reviewTotal">
+                                                $0.00
+                                            </strong>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="form-check checkout-agreement">
+
+                                <input
+                                    class="form-check-input"
+                                    id="checkoutAgreement"
+                                    name="checkoutAgreement"
+                                    type="checkbox"
+                                    required>
+
+                                <label
+                                    class="form-check-label"
+                                    for="checkoutAgreement">
+
+                                    I confirm that the entered information
+                                    is correct and agree to the terms.
+
+                                </label>
+
+                                <div class="invalid-feedback">
+
+                                    You must confirm before placing the order.
+
+                                </div>
+
+                            </div>
+
+                        </section>
+
+                    </form>
+
+                </div>
+
+
+                <!-- Checkout Footer -->
+
+                <div class="modal-footer checkout-modal-footer">
+
+                    <button
+                        class="btn nexora-btn-secondary"
+                        id="checkoutPreviousButton"
+                        type="button"
+                        hidden>
+
+                        <i class="bi bi-arrow-left"></i>
+
+                        Previous
+
+                    </button>
+
+
+                    <div class="checkout-footer-spacer"></div>
+
+
+                    <button
+                        class="btn nexora-btn-primary"
+                        id="checkoutNextButton"
+                        type="button">
+
+                        Continue to billing
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </button>
+
+
+                    <button
+                        class="btn nexora-btn-primary"
+                        id="placeOrderButton"
+                        type="button"
+                        hidden>
+
+                        <i class="bi bi-lock"></i>
+
+                        Place secure order
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ========================================
+         ORDER SUCCESS MODAL
+    ========================================= -->
+
+    <div
+        class="modal fade"
+        id="orderSuccessModal"
+        tabindex="-1"
+        aria-labelledby="orderSuccessModalLabel"
+        aria-hidden="true"
+        data-bs-backdrop="static">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content success-modal-content">
+
+                <div class="modal-body">
+
+                    <div class="success-icon">
+
+                        <i class="bi bi-check-lg"></i>
+
+                    </div>
+
+                    <span class="success-label">
+                        Payment successful
+                    </span>
+
+                    <h2 id="orderSuccessModalLabel">
+                        Your order is confirmed
+                    </h2>
+
+                    <p>
+
+                        Thank you for shopping with NEXORA.
+                        Your order confirmation number is:
+
+                    </p>
+
+                    <strong
+                        class="order-number"
+                        id="orderNumber">
+
+                        NXR-000000
+
+                    </strong>
+
+                    <button
+                        class="btn nexora-btn-primary"
+                        type="button"
+                        data-bs-dismiss="modal">
+
+                        Continue shopping
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ========================================
+         TOAST NOTIFICATION
+    ========================================= -->
+
+    <div
+        class="toast-container position-fixed bottom-0 end-0 p-3">
+
+        <div
+            class="toast nexora-toast"
+            id="notificationToast"
+            role="status"
+            aria-live="polite"
+            aria-atomic="true">
+
+            <div class="toast-body">
+
+                <div class="toast-icon">
+
+                    <i
+                        class="bi bi-check2"
+                        id="toastIcon">
+                    </i>
+
+                </div>
+
+                <div>
+
+                    <strong id="toastTitle">
+                        Success
+                    </strong>
+
+                    <p id="toastMessage">
+                        Action completed successfully.
+                    </p>
+
+                </div>
+
+
+                <button
+                    class="btn-close"
+                    type="button"
+                    data-bs-dismiss="toast"
+                    aria-label="Close notification">
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ========================================
+         BOOTSTRAP JAVASCRIPT
+    ========================================= -->
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+
+    <!-- ========================================
+         MAIN JAVASCRIPT MODULE
+    ========================================= -->
+
+    <script
+        type="module"
+        src="js/app.js">
+    </script>
+
+</body>
+
+</html>
